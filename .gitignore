@@ -1,0 +1,9 @@
+# Build output
+*.exe
+*.pdb
+
+# Runtime files created next to the exe
+BatteryWidget.ini
+error.log
+诊断信息.txt
+.write_test
